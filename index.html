@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nicole Care & Beauty | Schoonheidssalon Maasbree – Gezichtsbehandelingen, Massage & Laser Ontharing</title>
+  <meta name="description" content="Schoonheidssalon Nicole Care & Beauty in Maasbree (Noord-Limburg). Professionele gezichtsbehandelingen, massage, wellness, Diode Ice Laser ontharing, tanden bleken en meer. Maak online een afspraak.">
+  <meta name="keywords" content="schoonheidssalon Maasbree, schoonheidsspecialist Limburg, laser ontharing Maasbree, gezichtsbehandeling Limburg, massage Maasbree, wellness Noord-Limburg, tanden bleken Maasbree, Nicole Care Beauty">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Nicole Care & Beauty">
+  <meta property="og:title" content="Nicole Care & Beauty | Schoonheidssalon Maasbree">
+  <meta property="og:description" content="Professionele schoonheidsbehandelingen in Maasbree. Gezichtsbehandelingen, massage, Diode Ice Laser ontharing en meer.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nicolecareandbeauty.nl">
+  <meta property="og:image" content="Nicole.png">
+  <link rel="canonical" href="https://nicolecareandbeauty.nl">
+  <link rel="icon" type="image/webp" href="Logo.webp">
+  <link rel="apple-touch-icon" href="Logo.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Nicole Care & Beauty",
+    "description": "Schoonheidssalon in Maasbree met gezichtsbehandelingen, massage, wellness en Diode Ice Laser ontharing.",
+    "url": "https://nicolecareandbeauty.nl",
+    "telephone": "+31639176233",
+    "email": "nicolecareandbeauty@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Hagelkruisweg 2",
+      "postalCode": "5993 SC",
+      "addressLocality": "Maasbree",
+      "addressCountry": "NL"
+    },
+    "openingHours": ["Mo-Fr 09:00-17:00"],
+    "priceRange": "€€"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <img src="Logo.webp" alt="Nicole Care & Beauty" class="logo-img">
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#over">Over ons</a></li>
+        <li><a href="#behandelingen">Behandelingen</a></li>
+        <li><a href="#laser">Laser Ontharing</a></li>
+        <li><a href="#tarieven">Tarieven</a></li>
+        <li><a href="#cadeaubon">Cadeaubon</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#afspraak" class="nav-cta">Afspraak →</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-bg" id="hero-bg">
+      <canvas id="hero-canvas"></canvas>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-split">
+      <!-- LINKS: tekst -->
+      <div class="hero-left">
+        <div class="hero-badge reveal-hero">Maasbree · Noord-Limburg</div>
+        <h1 class="hero-title reveal-hero">
+          <span class="title-line">Schoonheid</span>
+          <span class="title-line italic">van binnen</span>
+          <span class="title-line">& buiten</span>
+        </h1>
+        <p class="hero-sub reveal-hero">Bij Nicole Care &amp; Beauty ervaart u echte verwennerij — in een stille, sfeervolle omgeving met professionele behandelingen op maat.</p>
+        <div class="hero-actions reveal-hero">
+          <a href="#afspraak" class="btn-primary">
+            <span>Maak een afspraak</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+          <a href="#behandelingen" class="btn-ghost">Ontdek behandelingen</a>
+        </div>
+        <div class="hero-scroll-hint reveal-hero">
+          <span class="scroll-line"></span>
+          <span class="scroll-text">Scroll</span>
+        </div>
+      </div>
+
+      <!-- RECHTS: foto Nicole -->
+      <div class="hero-right reveal-hero">
+        <div class="hero-photo-wrap">
+          <img src="Nicole.png" alt="Nicole Care & Beauty" class="hero-photo">
+          <div class="hero-photo-ring"></div>
+          <div class="hero-photo-badge">
+            <span class="hpb-num">15+</span>
+            <span class="hpb-txt">jaar ervaring</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- STATS -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-block reveal">
+          <span class="stat-num" data-target="15">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Jaar ervaring</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-block reveal">
+          <span class="stat-num" data-target="30">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Behandelingen</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-block reveal">
+          <span class="stat-num" data-target="5">0</span><span class="stat-suffix"></span>
+          <span class="stat-label">Premium merken</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-block reveal">
+          <span class="stat-num" data-target="100">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Persoonlijke aanpak</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVER NICOLE -->
+  <section id="over" class="over">
+    <div class="container">
+      <div class="over-grid">
+        <div class="over-visual reveal">
+          <div class="over-img-wrap">
+            <img src="Nicole.png" alt="Nicole Care & Beauty" loading="lazy">
+            <div class="over-img-accent"></div>
+          </div>
+          <div class="over-quote-card">
+            <p class="quote-text">"Elke behandeling is een moment voor uzelf."</p>
+            <span class="quote-author">— Nicole</span>
+          </div>
+        </div>
+        <div class="over-text">
+          <p class="section-eyebrow reveal">Over ons</p>
+          <h2 class="reveal">Persoonlijk,<br><em>professioneel</em><br>&amp; met hart</h2>
+          <p class="reveal">Welkom bij Nicole Care &amp; Beauty in het sfeervolle Maasbree. In onze salon staat u als mens centraal — niet als nummer. Met meer dan 15 jaar ervaring behandelen we uw huid en lichaam met de zorg en aandacht die u verdient.</p>
+          <p class="reveal">Wij werken uitsluitend met de beste professionele merken — van de Italiaanse Diego Dalla Palma Professional tot het Spaanse Germaine de Capuccini — zodat elk resultaat zichtbaar en voelbaar is.</p>
+          <div class="over-features reveal">
+            <div class="feature-item">
+              <span class="feature-icon">✦</span>
+              <span>Behandelingen op maat</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✦</span>
+              <span>Persoonlijk huidadvies</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✦</span>
+              <span>Rustige, intieme sfeer</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✦</span>
+              <span>Premium producten</span>
+            </div>
+          </div>
+          <a href="#afspraak" class="btn-primary reveal">Plan uw bezoek</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEHANDELINGEN -->
+  <section id="behandelingen" class="behandelingen">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Ons aanbod</p>
+        <h2>Alle behandelingen</h2>
+        <p class="section-intro">Van intensieve huidverbetering tot totale lichaamsverwennerij.</p>
+      </div>
+
+      <div class="behandeling-grid">
+
+        <div class="behandeling-card large reveal">
+          <div class="card-bg" style="background-image:url('https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800&q=80&auto=format&fit=crop')"></div>
+          <div class="card-content">
+            <span class="card-tag">Populair</span>
+            <h3>Gezichtsbehandelingen</h3>
+            <p>Klassieke verzorging, anti-aging en huidverbetering met Germaine de Capuccini.</p>
+            <ul>
+              <li>So Delicate &amp; Purexpert</li>
+              <li>Timexpert Anti-Aging reeks</li>
+              <li>CO₂ Carboxy Therapie</li>
+              <li>Green Sea Peeling</li>
+            </ul>
+            <a href="#tarieven" class="card-cta">Tarieven bekijken →</a>
+          </div>
+        </div>
+
+        <div class="behandeling-card reveal">
+          <div class="card-bg" style="background-image:url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80&auto=format&fit=crop')"></div>
+          <div class="card-content">
+            <h3>Massage</h3>
+            <p>Ontspanning van hoofd tot teen met een massage die past bij uw behoefte.</p>
+            <ul>
+              <li>Ontspanningsmassage</li>
+              <li>Hotstone massage</li>
+              <li>Anti-stress massage</li>
+            </ul>
+            <a href="#tarieven" class="card-cta">Tarieven bekijken →</a>
+          </div>
+        </div>
+
+        <div class="behandeling-card reveal">
+          <div class="card-bg" style="background-image:url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=80&auto=format&fit=crop')"></div>
+          <div class="card-content">
+            <h3>Wellness &amp; Lichaam</h3>
+            <p>Luxe spa-rituelen voor lichaam en huid.</p>
+            <ul>
+              <li>Spa Wellness rugbehandeling</li>
+              <li>Body exfoliatie</li>
+              <li>Warme wax massage</li>
+            </ul>
+            <a href="#tarieven" class="card-cta">Tarieven bekijken →</a>
+          </div>
+        </div>
+
+        <div class="behandeling-card reveal">
+          <div class="card-bg" style="background-image:url('IPL Laser.png')"></div>
+          <div class="card-content">
+            <span class="card-tag">Nieuw</span>
+            <h3>Diode Ice Laser Ontharing</h3>
+            <p>Definitief ontharen met de Medi-Smart Quattro Wave Diode Ice Laser — geschikt voor alle huidtypen.</p>
+            <ul>
+              <li>Benen, oksels, armen, rug</li>
+              <li>Gezicht, bikinilijn &amp; borst</li>
+              <li>Pijnloos dankzij ICE-koeling</li>
+            </ul>
+            <a href="#laser" class="card-cta">Meer informatie →</a>
+          </div>
+        </div>
+
+        <div class="behandeling-card reveal">
+          <div class="card-bg" style="background-image:url('Tandenbleken.png')"></div>
+          <div class="card-content">
+            <span class="card-tag card-tag-promo">€50 actie</span>
+            <h3>Tanden Bleken</h3>
+            <p>Een stralend witte glimlach in één behandeling.</p>
+            <ul>
+              <li>3 × 15 minuten</li>
+              <li>Direct resultaat</li>
+              <li>Veilig &amp; comfortabel</li>
+            </ul>
+            <a href="#afspraak" class="card-cta">Afspraak maken →</a>
+          </div>
+        </div>
+
+        <div class="behandeling-card reveal">
+          <div class="card-bg" style="background-image:url('https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&q=80&auto=format&fit=crop')"></div>
+          <div class="card-content">
+            <h3>Epileren &amp; Harsen</h3>
+            <p>Wenkbrauw- en wimperbehandelingen plus harsing op maat.</p>
+            <ul>
+              <li>Wenkbrauwen epileren &amp; verven</li>
+              <li>Wimpers verven</li>
+              <li>Harsen gezicht &amp; lichaam</li>
+            </ul>
+            <a href="#tarieven" class="card-cta">Tarieven bekijken →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LASER SECTIE -->
+  <section id="laser" class="laser-sectie">
+    <div class="container">
+      <div class="laser-header reveal">
+        <p class="section-eyebrow">Nieuwe behandeling</p>
+        <h2>Diode Ice Laser<br><em>Definitief ontharen</em></h2>
+        <p class="section-intro">De nieuwe generatie haarverwijdering met de Medi-Smart Quattro Wave Diode Ice Laser. Maximale effectiviteit, minimaal ongemak, maximale omzet.</p>
+      </div>
+
+      <!-- VIDEO BANNER -->
+      <div class="laser-video-wrap reveal">
+        <video class="laser-video" autoplay muted loop playsinline>
+          <source src="IPL Laser/WhatsApp Video 2026-06-28 at 15.16.39.mp4" type="video/mp4">
+        </video>
+        <div class="laser-video-overlay">
+          <span class="laser-video-label">Medi-Smart Diode Ice Laser in actie</span>
+        </div>
+      </div>
+
+      <div class="laser-grid">
+        <div class="laser-voordelen reveal">
+          <h3>4 golflengtes in één platform</h3>
+          <div class="laser-wave">
+            <span class="wave-nm">755 nm</span>
+            <div><strong>Precisie &amp; fijne haren</strong><p>Ideaal voor lichte huidtypen en fijn gepigmenteerde haren. Perfect voor gevoelige zones zoals bovenlip en gelaat.</p></div>
+          </div>
+          <div class="laser-wave">
+            <span class="wave-nm">808 nm</span>
+            <div><strong>De gouden standaard</strong><p>Optimale balans tussen penetratie en absorptie. Geschikt voor de meeste huid- en haartypen.</p></div>
+          </div>
+          <div class="laser-wave">
+            <span class="wave-nm">940 nm</span>
+            <div><strong>Extra ondersteuning</strong><p>Effectief bij fijnere en meer vasculair gevoede haren.</p></div>
+          </div>
+          <div class="laser-wave">
+            <span class="wave-nm">1064 nm</span>
+            <div><strong>Veilig bij donkere huidtypen</strong><p>Diepe penetratie met lage melanine-absorptie. Geschikt voor huidtype IV–VI.</p></div>
+          </div>
+        </div>
+
+        <div class="laser-info reveal">
+          <div class="laser-badges">
+            <div class="laser-badge"><span>✦</span><strong>Quattro Wave</strong><span>technologie</span></div>
+            <div class="laser-badge"><span>❄</span><strong>Sapphire ICE</strong><span>koeling</span></div>
+            <div class="laser-badge"><span>◎</span><strong>Alle huidtypen</strong><span>I – VI</span></div>
+            <div class="laser-badge"><span>✧</span><strong>Pijnloos</strong><span>behandelen</span></div>
+          </div>
+          <p class="laser-desc">De Medi-Smart Diode Ice Laser is ontwikkeld voor salons die willen werken met maximale effectiviteit en comfort. De geïntegreerde Sapphire ICE-koeling zorgt voor continue huidbescherming tijdens de behandeling en verhoogt het comfort voor uw cliënten — zonder concessies te doen aan kracht of resultaat.</p>
+        </div>
+      </div>
+
+      <!-- FOTO GALERIJ -->
+      <div class="laser-gallery reveal">
+        <img src="IPL Laser/WhatsApp Image 2026-06-28 at 15.16.38.jpeg" alt="Diode Ice Laser behandeling" class="laser-gallery-img">
+        <img src="IPL Laser/WhatsApp Image 2026-06-28 at 15.16.38 (1).jpeg" alt="Diode Ice Laser apparaat" class="laser-gallery-img">
+      </div>
+
+      <!-- TARIEVEN LASER -->
+      <div class="laser-tarieven reveal">
+        <h3>Tarieven Diode Ice Laser</h3>
+        <p class="laser-tarief-note">Inclusief BTW · Kuurverband van 6–8 sessies aanbevolen</p>
+        <div class="laser-prijzen">
+          <div class="laser-prijs-item"><span class="lp-zone">Bovenlip</span><span class="lp-tijd">15 min</span><span class="lp-prijs">€ 44,00</span></div>
+          <div class="laser-prijs-item"><span class="lp-zone">Oren</span><span class="lp-tijd">15 min</span><span class="lp-prijs">€ 44,00</span></div>
+          <div class="laser-prijs-item"><span class="lp-zone">Gelaat volledig</span><span class="lp-tijd">30 min</span><span class="lp-prijs">€ 88,00</span></div>
+          <div class="laser-prijs-item"><span class="lp-zone">Bikinilijn</span><span class="lp-tijd">15 min</span><span class="lp-prijs">€ 77,00</span></div>
+          <div class="laser-prijs-item"><span class="lp-zone">Schaamstreek volledig</span><span class="lp-tijd">15 min</span><span class="lp-prijs">€ 93,50</span></div>
+          <div class="laser-prijs-item"><span class="lp-zone">Oksels</span><span class="lp-tijd">15 min</span><span class="lp-prijs">€ 49,50</span></div>
+          <div class="laser-prijs-item"><span class="lp-zone">Borst</span><span class="lp-tijd">15 min</span><span class="lp-prijs">€ 93,50</span></div>
+          <div class="laser-prijs-item"><span class="lp-zone">Rug volledig</span><span class="lp-tijd">45 min</span><span class="lp-prijs">€ 209,00</span></div>
+          <div class="laser-prijs-item"><span class="lp-zone">Schouders</span><span class="lp-tijd">15 min</span><span class="lp-prijs">€ 77,00</span></div>
+          <div class="laser-prijs-item"><span class="lp-zone">Rug + schouders</span><span class="lp-tijd">45 min</span><span class="lp-prijs">€ 247,50</span></div>
+          <div class="laser-prijs-item"><span class="lp-zone">Onderbenen met knie</span><span class="lp-tijd">30 min</span><span class="lp-prijs">€ 148,50</span></div>
+          <div class="laser-prijs-item"><span class="lp-zone">Benen volledig</span><span class="lp-tijd">45 min</span><span class="lp-prijs">€ 220,00</span></div>
+        </div>
+        <a href="#afspraak" class="btn-primary">Afspraak maken</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MERKEN TICKER LARGE -->
+  <section class="merken-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Kwaliteit</p>
+        <h2>Onze merken</h2>
+      </div>
+      <div class="merken-track">
+        <div class="merken-inner">
+          <div class="merk-pill">Diego Dalla Palma</div>
+          <div class="merk-pill">Germaine de Capuccini</div>
+          <div class="merk-pill">Adven</div>
+          <div class="merk-pill">Ernani Lata</div>
+          <div class="merk-pill">Malima</div>
+          <div class="merk-pill">Diego Dalla Palma</div>
+          <div class="merk-pill">Germaine de Capuccini</div>
+          <div class="merk-pill">Adven</div>
+          <div class="merk-pill">Ernani Lata</div>
+          <div class="merk-pill">Malima</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TARIEVEN -->
+  <section id="tarieven" class="tarieven">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Transparant</p>
+        <h2>Tarieven</h2>
+        <p class="section-intro">Alle prijzen zijn inclusief BTW. Bij combinatie met een gezichtsbehandeling 10% korting.</p>
+      </div>
+
+      <div class="tarief-tabs reveal">
+        <button class="tab-btn active" data-tab="gezicht">Gezicht</button>
+        <button class="tab-btn" data-tab="massage">Massage</button>
+        <button class="tab-btn" data-tab="wellness">Wellness</button>
+        <button class="tab-btn" data-tab="epileren">Epileren &amp; Harsen</button>
+        <button class="tab-btn" data-tab="overig">Overig</button>
+      </div>
+
+      <div class="tarief-content">
+
+        <div class="tab-panel active" id="tab-gezicht">
+          <div class="prijslijst">
+            <div class="prijs-groep">
+              <h4>Classics</h4>
+              <div class="prijs-item"><span>So Delicate</span><span>€ 75,00</span></div>
+              <div class="prijs-item"><span>Purexpert</span><span>€ 75,00</span></div>
+            </div>
+            <div class="prijs-groep">
+              <h4>Anti-Aging Timexpert</h4>
+              <div class="prijs-item"><span>Timexpert Intense Hydraluronic</span><span>€ 85,00</span></div>
+              <div class="prijs-item"><span>Timexpert Radiance C+</span><span>€ 105,00</span></div>
+              <div class="prijs-item"><span>Timexpert SNRS</span><span>€ 95,00</span></div>
+              <div class="prijs-item"><span>Timexpert Rides NEO AGE</span><span>€ 110,00</span></div>
+              <div class="prijs-item"><span>Timexpert Lift(IN)</span><span>€ 110,00</span></div>
+            </div>
+            <div class="prijs-groep">
+              <h4>Huidverbetering</h4>
+              <div class="prijs-item"><span>Green Sea Peeling</span><span>€ 89,00</span></div>
+              <div class="prijs-item"><span>CO₂ Carboxy Therapie gezicht &amp; hals</span><span>€ 77,50</span></div>
+              <div class="prijs-item"><span>CO₂ + Ultra V Lift Mask</span><span>€ 125,00</span></div>
+              <div class="prijs-item"><span>CO₂ pakket 4 behandelingen</span><span>€ 310,00</span></div>
+              <div class="prijs-item"><span>CO₂ gezicht, hals &amp; décolletage</span><span>€ 90,00</span></div>
+              <div class="prijs-item"><span>CO₂ pakket gezicht/hals/décolletage (4×)</span><span>€ 450,00</span></div>
+            </div>
+            <div class="prijs-groep">
+              <h4>BIAB Nagels</h4>
+              <div class="prijs-item"><span>Nieuw</span><span>€ 55,00</span></div>
+              <div class="prijs-item"><span>Onderhoud</span><span>€ 35,00</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-massage">
+          <div class="prijslijst">
+            <div class="prijs-groep">
+              <h4>Massages</h4>
+              <div class="prijs-item"><span>Ontspanningsmassage (45 min)</span><span>€ 55,00</span></div>
+              <div class="prijs-item"><span>Anti-stress massage (30 min)</span><span>€ 40,00</span></div>
+              <div class="prijs-item"><span>Hotstone massage rug/nek/schouders (30 min)</span><span>€ 40,00</span></div>
+              <div class="prijs-item"><span>Hotstone massage rugzijde (45 min)</span><span>€ 55,00</span></div>
+              <div class="prijs-item"><span>Voet- of handmassage (10 min)</span><span>€ 20,00</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-wellness">
+          <div class="prijslijst">
+            <div class="prijs-groep">
+              <h4>Wellness &amp; Lichaam</h4>
+              <div class="prijs-item"><span>Spa Wellness rugbehandeling (60 min)</span><span>€ 72,50</span></div>
+              <div class="prijs-item"><span>Body exfoliatie (30 min)</span><span>€ 27,50</span></div>
+              <div class="prijs-item"><span>Warme wax massage rug (30 min)</span><span>€ 40,00</span></div>
+              <div class="prijs-item"><span>Warme wax massage rugzijde (45 min)</span><span>€ 55,00</span></div>
+              <div class="prijs-item"><span>Paraffine behandeling handen/voeten (30 min)</span><span>€ 25,00</span></div>
+              <div class="prijs-item"><span>Paraffine behandeling handen/voeten (60 min)</span><span>€ 45,00</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-epileren">
+          <div class="prijslijst">
+            <div class="prijs-groep">
+              <h4>Wenkbrauwen &amp; Wimpers</h4>
+              <div class="prijs-item"><span>Wenkbrauwen epileren/harsen</span><span>€ 15,00</span></div>
+              <div class="prijs-item"><span>Wimpers verven</span><span>€ 18,50</span></div>
+              <div class="prijs-item"><span>Wenkbrauwen verven</span><span>€ 15,00</span></div>
+              <div class="prijs-item"><span>Wimpers &amp; wenkbrauwen verven</span><span>€ 24,00</span></div>
+              <div class="prijs-item"><span>Epileren &amp; verven wenkbrauwen</span><span>€ 26,00</span></div>
+              <div class="prijs-item"><span>Epileren &amp; verven wimpers</span><span>€ 26,00</span></div>
+              <div class="prijs-item"><span>Epileren &amp; verven wimpers/wenkbrauwen</span><span>€ 27,50</span></div>
+            </div>
+            <div class="prijs-groep">
+              <h4>Harsen Gezicht</h4>
+              <div class="prijs-item"><span>Kin/bovenlip (epileren &amp; harsen)</span><span>€ 25,00</span></div>
+              <div class="prijs-item"><span>Bovenlip &amp; kin</span><span>€ 26,00</span></div>
+              <div class="prijs-item"><span>Bovenlip of kin harsen</span><span>€ 14,50</span></div>
+              <div class="prijs-item"><span>Boven- &amp; onderlip harsen</span><span>€ 23,00</span></div>
+              <div class="prijs-item"><span>Gezicht harsen</span><span>€ 18,00</span></div>
+              <div class="prijs-item"><span>Kaaklijn harsen</span><span>€ 15,00</span></div>
+            </div>
+            <div class="prijs-groep">
+              <h4>Harsen Lichaam</h4>
+              <div class="prijs-item"><span>Onderbenen + knieën</span><span>€ 30,00</span></div>
+              <div class="prijs-item"><span>Volledige benen</span><span>€ 60,00</span></div>
+              <div class="prijs-item"><span>Oksels</span><span>€ 20,00</span></div>
+              <div class="prijs-item"><span>Armen</span><span>€ 30,00</span></div>
+              <div class="prijs-item"><span>Rug/schouders</span><span>€ 30,00</span></div>
+              <div class="prijs-item"><span>Borst</span><span>€ 24,50</span></div>
+              <div class="prijs-item"><span>Buik</span><span>€ 15,00</span></div>
+              <div class="prijs-item"><span>Schouders</span><span>€ 22,50</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-overig">
+          <div class="prijslijst">
+            <div class="prijs-groep">
+              <h4>Tanden Bleken</h4>
+              <div class="prijs-item highlight"><span>3 × 15 minuten — Actieprijs</span><span>€ 50,00</span></div>
+            </div>
+            <div class="prijs-groep">
+              <h4>Extra's bij behandeling</h4>
+              <div class="prijs-item"><span>Stoomapparaat</span><span>€ 9,00</span></div>
+              <div class="prijs-item"><span>Onzuiverheden verwijderen (licht)</span><span>€ 10,00</span></div>
+              <div class="prijs-item"><span>Onzuiverheden verwijderen (matig)</span><span>€ 15,00</span></div>
+              <div class="prijs-item"><span>Onzuiverheden verwijderen (uitgebreid)</span><span>€ 15,00+</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <p class="tarief-note reveal">Annuleren minimaal 48 uur van tevoren. Bij later annuleren wordt 50% van het tarief in rekening gebracht.</p>
+    </div>
+  </section>
+
+  <!-- ACTIE BANNER -->
+  <section class="actie-banner">
+    <div class="container">
+      <div class="actie-inner reveal">
+        <div class="actie-left">
+          <span class="actie-tag">Tijdelijke actie</span>
+          <h3>Tanden bleken voor slechts <em>€50</em></h3>
+          <p>3 × 15 minuten professioneel tanden bleken. Direct zichtbaar resultaat. Vraag snel uw afspraak aan!</p>
+        </div>
+        <a href="#afspraak" class="btn-primary">Profiteer nu →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Ervaringen</p>
+        <h2>Wat klanten zeggen</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div class="review-sterren">★★★★★</div>
+          <p class="review-tekst">"Ik kom al jaren bij Nicole en ben altijd weer onder de indruk van haar vakkennis en de persoonlijke aanpak. Mijn huid straalt na elke behandeling!"</p>
+          <div class="review-auteur">
+            <div class="review-avatar">M</div>
+            <div><strong>Manon V.</strong><span>Gezichtsbehandeling</span></div>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-sterren">★★★★★</div>
+          <p class="review-tekst">"De hotstone massage was heerlijk ontspannend. Nicole neemt echt de tijd voor je en de sfeer in de salon is super rustig. Aanrader!"</p>
+          <div class="review-auteur">
+            <div class="review-avatar">S</div>
+            <div><strong>Sandra K.</strong><span>Hotstone Massage</span></div>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-sterren">★★★★★</div>
+          <p class="review-tekst">"De Diode Ice Laser ontharing is geweldig. Echt pijnloos en al na een paar sessies enorm verschil. Nicole legt alles goed uit en je voelt je meteen op je gemak."</p>
+          <div class="review-auteur">
+            <div class="review-avatar">L</div>
+            <div><strong>Lisa B.</strong><span>Laser Ontharing</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CADEAUBON -->
+  <section id="cadeaubon" class="cadeaubon">
+    <div class="container">
+      <div class="cadeaubon-inner reveal">
+        <div class="cadeaubon-text">
+          <p class="section-eyebrow">Het perfecte cadeau</p>
+          <h2>Geef een<br><em>moment van rust</em></h2>
+          <p>Een cadeaubon van Nicole Care &amp; Beauty is het meest persoonlijke cadeau dat u kunt geven. Geldig voor alle behandelingen, in elk gewenst bedrag.</p>
+          <ul class="cadeau-voordelen">
+            <li><span>✦</span> Geldig voor alle behandelingen</li>
+            <li><span>✦</span> Elk gewenst bedrag</li>
+            <li><span>✦</span> Mooi verpakt</li>
+            <li><span>✦</span> Ideaal als verjaardag- of feestdagcadeau</li>
+          </ul>
+          <a href="#afspraak" class="btn-primary">Cadeaubon aanvragen</a>
+        </div>
+        <div class="cadeaubon-card-wrap">
+          <div class="gift-card">
+            <div class="gift-card-top">
+              <span class="gc-logo-name">Nicole</span>
+              <span class="gc-logo-sub">Care &amp; Beauty</span>
+            </div>
+            <div class="gift-card-mid">
+              <span class="gc-label">Cadeaubon</span>
+              <span class="gc-amount">Naar keuze</span>
+            </div>
+            <div class="gift-card-bottom">
+              <span>Schoonheidssalon · Maasbree</span>
+              <span>nicolecareandbeauty.nl</span>
+            </div>
+            <div class="gc-shine"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AFSPRAAK + CONTACT -->
+  <section id="afspraak" class="afspraak">
+    <div class="container">
+      <div class="afspraak-inner">
+        <div class="afspraak-info reveal">
+          <p class="section-eyebrow">Reserveer uw moment</p>
+          <h2>Maak een<br><em>afspraak</em></h2>
+          <p>Vul het formulier in of neem direct contact op. Wij bevestigen uw afspraak zo snel mogelijk.</p>
+
+          <div class="contact-cards">
+            <a href="tel:+31639176233" class="contact-card">
+              <div class="cc-icon">☎</div>
+              <div>
+                <span class="cc-label">Bellen</span>
+                <span class="cc-value">+31 6 39176233</span>
+              </div>
+            </a>
+            <a href="mailto:nicolecareandbeauty@gmail.com" class="contact-card">
+              <div class="cc-icon">✉</div>
+              <div>
+                <span class="cc-label">E-mailen</span>
+                <span class="cc-value">nicolecareandbeauty@gmail.com</span>
+              </div>
+            </a>
+            <div class="contact-card">
+              <div class="cc-icon">◎</div>
+              <div>
+                <span class="cc-label">Adres</span>
+                <span class="cc-value">Hagelkruisweg 2, Maasbree</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="openingstijden">
+            <h4>Openingstijden</h4>
+            <div class="tijden-grid">
+              <span>Maandag – Vrijdag</span><span>09:00 – 17:00</span>
+              <span>Zaterdag</span><span>Op aanvraag</span>
+              <span>Zondag</span><span>Gesloten</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- GOOGLE MAPS -->
+        <div class="maps-wrap reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2482.3!2d6.0512!3d51.3681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c77b0b0b0b0b0b%3A0x0!2sHagelkruisweg%202%2C%205993%20SC%20Maasbree!5e0!3m2!1snl!2snl!4v1234567890"
+            width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Nicole Care & Beauty locatie">
+          </iframe>
+        </div>
+
+        <form class="afspraak-form reveal" id="afspraak-form" novalidate>
+          <h3>Afspraak aanvragen</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="naam">Naam *</label>
+              <input type="text" id="naam" name="naam" placeholder="Uw volledige naam" required>
+            </div>
+            <div class="form-group">
+              <label for="telefoon">Telefoon *</label>
+              <input type="tel" id="telefoon" name="telefoon" placeholder="+31 6 00000000" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">E-mailadres *</label>
+            <input type="email" id="email" name="email" placeholder="uw@email.nl" required>
+          </div>
+          <div class="form-group">
+            <label for="behandeling">Gewenste behandeling</label>
+            <select id="behandeling" name="behandeling">
+              <option value="">Selecteer een behandeling</option>
+              <optgroup label="Gezichtsbehandelingen">
+                <option>So Delicate</option>
+                <option>Purexpert</option>
+                <option>Timexpert Anti-Aging</option>
+                <option>CO₂ Carboxy Therapie</option>
+                <option>Green Sea Peeling</option>
+              </optgroup>
+              <optgroup label="Massage">
+                <option>Ontspanningsmassage</option>
+                <option>Anti-stress massage</option>
+                <option>Hotstone massage</option>
+                <option>Voet- of handmassage</option>
+              </optgroup>
+              <optgroup label="Wellness">
+                <option>Spa Wellness rugbehandeling</option>
+                <option>Body exfoliatie</option>
+                <option>Warme wax massage</option>
+                <option>Paraffine behandeling</option>
+              </optgroup>
+              <optgroup label="Overig">
+                <option>IPL Ontharing</option>
+                <option>Tanden bleken</option>
+                <option>Epileren / Harsen</option>
+                <option>BIAB Nagels</option>
+                <option>Cadeaubon</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="datum">Voorkeursdatum</label>
+              <input type="date" id="datum" name="datum">
+            </div>
+            <div class="form-group">
+              <label for="tijd">Voorkeurstijd</label>
+              <select id="tijd" name="tijd">
+                <option value="">Geen voorkeur</option>
+                <option>09:00 – 10:00</option>
+                <option>10:00 – 11:00</option>
+                <option>11:00 – 12:00</option>
+                <option>13:00 – 14:00</option>
+                <option>14:00 – 15:00</option>
+                <option>15:00 – 16:00</option>
+                <option>16:00 – 17:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="bericht">Opmerkingen</label>
+            <textarea id="bericht" name="bericht" rows="3" placeholder="Eventuele wensen, vragen of huidtype..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full" id="submit-btn">
+            <span>Afspraak aanvragen</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+          <div class="form-success" id="form-success">
+            <span class="success-icon">✓</span>
+            <div>
+              <strong>Bedankt voor uw aanvraag!</strong>
+              <p>Wij nemen zo snel mogelijk contact met u op om de afspraak te bevestigen.</p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="logo">
+              <img src="Logo.webp" alt="Nicole Care & Beauty" class="logo-img footer-logo-img">
+            </div>
+            <p>Professionele schoonheidsbehandelingen in een persoonlijke, sfeervolle omgeving in Maasbree.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook" class="social-link">f</a>
+              <a href="#" aria-label="Instagram" class="social-link">ig</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h5>Behandelingen</h5>
+            <ul>
+              <li><a href="#behandelingen">Gezichtsbehandelingen</a></li>
+              <li><a href="#behandelingen">Massage</a></li>
+              <li><a href="#behandelingen">Wellness &amp; Lichaam</a></li>
+              <li><a href="#behandelingen">IPL Ontharing</a></li>
+              <li><a href="#behandelingen">Tanden bleken</a></li>
+              <li><a href="#behandelingen">Epileren &amp; Harsen</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Informatie</h5>
+            <ul>
+              <li><a href="#over">Over ons</a></li>
+              <li><a href="#tarieven">Tarieven</a></li>
+              <li><a href="#cadeaubon">Cadeaubon</a></li>
+              <li><a href="#afspraak">Afspraak maken</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Contact</h5>
+            <p>Hagelkruisweg 2<br>5993 SC Maasbree</p>
+            <p><a href="tel:+31639176233">+31 6 39176233</a></p>
+            <p><a href="mailto:nicolecareandbeauty@gmail.com">nicolecareandbeauty@gmail.com</a></p>
+            <p class="kvk">KVK: 77773896</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Nicole Care &amp; Beauty · Alle rechten voorbehouden</p>
+        <p>Annuleren minimaal 48 uur van tevoren · 50% bij later annuleren</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/31639176233?text=Hallo%2C%20ik%20wil%20graag%20een%20afspraak%20maken." class="whatsapp-fab" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="whatsapp-tooltip">WhatsApp ons</span>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
